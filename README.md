@@ -100,15 +100,17 @@ Get-FileHash .\PCMonitor-Setup-*.exe
 
 ## Mises à jour
 
-PC Monitor peut vous prévenir quand une nouvelle version sort. **Cette recherche est désactivée par défaut.** Pour
-l'activer, ouvrez la page **À propos** et cochez la case de la carte « Nouvelle version » :
+PC Monitor peut vous prévenir quand une nouvelle version sort. **Rien n'est activé sans votre accord** : la question
+est posée au premier lancement, ou une seule fois après une mise à jour. Le choix se change ensuite dans la page
+**À propos**, carte « Nouvelle version » :
 
 ![Carte « Nouvelle version » de la page À propos, avec la case « Chercher une nouvelle version une fois par jour »](images/nouvelle-version.png)
 
 - L'application lit alors cette page GitHub une fois par jour, et vous prévient s'il y a du nouveau.
 - Elle ne télécharge et n'installe rien toute seule : un bouton ouvre la page, et vous décidez.
 - Pour installer la nouvelle version, fermez PC Monitor et lancez le nouvel installeur. Vos réglages sont gardés.
-- La recherche existe depuis la 2.0.2. Les versions plus anciennes se mettent à jour à la main.
+- La recherche existe depuis la 2.0.2, et la question depuis la 2.0.3. Les versions plus anciennes se mettent à jour
+  à la main.
 
 ## Outils facultatifs
 
