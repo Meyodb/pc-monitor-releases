@@ -1,34 +1,57 @@
 # PC Monitor
 
-Surveillance du matériel et du logiciel en temps réel pour Windows 10 et 11 : processeur, carte graphique,
-températures, mémoire, disques, réseau, santé du PC, nettoyage, jeux et éclairage RGB.
+Votre PC en temps réel : températures, performances, santé, nettoyage et jeux, dans une seule application pour
+Windows 10 et 11.
 
-## Télécharger
+### [⬇ Télécharger la dernière version](https://github.com/Meyodb/pc-monitor-releases/releases/latest)
 
-**[Dernière version](https://github.com/Meyodb/pc-monitor-releases/releases/latest)** : prenez le fichier
-`PCMonitor-Setup-X.Y.Z.exe`.
+![Tableau de bord de PC Monitor : processeur, carte graphique, températures, mémoire, réseau et stockage](images/tableau-de-bord.png)
 
-- Windows 10 (1809 ou plus récent) ou Windows 11, en 64 bits.
-- Installation pour vous seul, sans droits administrateur, ou pour tous les comptes du PC.
-- Une mise à jour s'installe par-dessus l'ancienne version et garde vos réglages. Fermez PC Monitor avant.
+## Ce que fait l'application
 
-## Avertissement de Windows
+- **Surveiller** : processeur, carte graphique, mémoire, disques, réseau, températures et consommation, avec un
+  historique et des alertes.
+- **Vérifier la santé du PC** : un score sur 100 détaillé, l'état des disques, la sécurité, les pilotes et les
+  plantages de Windows.
+- **Nettoyer** : fichiers temporaires, doublons, gros fichiers et restes de logiciels. Chaque action montre un
+  aperçu et demande votre accord.
+- **Jouer** : images par seconde, overlay en jeu et bilan de chaque partie.
+- **Personnaliser** : widgets de bureau, éclairage RGB avec OpenRGB, plusieurs tableaux de bord.
 
-Le programme n'est pas signé. Au premier lancement, Windows peut afficher « Windows a protégé votre
-ordinateur » : cliquez sur « Informations complémentaires », puis sur « Exécuter quand même ».
+| Santé du PC | Jeux |
+|---|---|
+| ![Page Santé : score sur 100 et recommandations](images/sante.png) | ![Page Jeux : images par seconde et réglages de l'overlay](images/jeux.png) |
 
-Pour vérifier le fichier téléchargé, comparez son empreinte avec celle de la page de la version :
+*Captures prises en mode démo : les valeurs sont fictives.*
+
+## Installer
+
+1. Téléchargez `PCMonitor-Setup-X.Y.Z.exe` depuis la [dernière version](https://github.com/Meyodb/pc-monitor-releases/releases/latest).
+2. Lancez-le. Si Windows affiche « Windows a protégé votre ordinateur », cliquez sur « Informations
+   complémentaires », puis sur « Exécuter quand même » : le programme n'est pas signé.
+3. Choisissez « pour moi » (sans droits administrateur) ou « pour tous les utilisateurs ».
+
+**Mettre à jour** : fermez PC Monitor et lancez le nouvel installeur. Vos réglages sont gardés.
+
+**Configuration** : Windows 10 (1809 ou plus récent) ou Windows 11, en 64 bits.
+
+<details>
+<summary>Vérifier le fichier téléchargé</summary>
+
+Dans PowerShell, comparez cette empreinte avec celle écrite sur la page de la version :
 
 ```powershell
-Get-FileHash .\PCMonitor-Setup-2.0.2.exe
+Get-FileHash .\PCMonitor-Setup-*.exe
 ```
+
+</details>
 
 ## Vie privée
 
-Les mesures restent sur votre PC. Les fonctions qui vont sur Internet, dont la recherche d'une nouvelle
-version, sont désactivées par défaut.
+Les mesures restent sur votre PC. Les fonctions qui vont sur Internet, dont la recherche d'une nouvelle version,
+sont désactivées par défaut.
 
 ## Licences
 
-Les composants tiers et leurs licences sont listés dans `LICENCES.txt`, installé à côté du programme. Ce dépôt
-ne contient que les installeurs, pas le code de PC Monitor.
+Les licences des composants tiers sont dans `LICENCES.txt`, installé à côté du programme. Ce dépôt ne contient
+que les installeurs, pas le code de PC Monitor.
