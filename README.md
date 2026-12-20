@@ -68,6 +68,11 @@ Windows 10 et 11. Interface en français ou en anglais, thème sombre ou clair.
 - **Comparaison** : ce qui a changé sur le PC entre deux dates (matériel, pilotes, logiciels, réglages).
 - **Rapport** : une fiche complète du PC en HTML et en PDF, identifiants masqués par défaut.
 
+Chaque opération qui fait attendre montre son avancement : l'étape en cours, les Mo téléchargés ou les fichiers
+traités, et le temps écoulé. Vous pouvez masquer la fenêtre : l'opération continue, et son résultat s'affiche à la fin.
+
+![Mise à jour de deux logiciels : barre de progression, étape en cours et état de chaque logiciel](images/progression.png)
+
 ### Personnaliser et connecter
 
 - **Widgets de bureau** transparents, mini-widget et icône dans la zone de notification.
@@ -137,8 +142,10 @@ L'application fonctionne sans eux. Ils ajoutent des informations que Windows ne 
   été essayées sur du vrai matériel.
 - Le contrôle des ventilateurs n'a pas encore été essayé sur de vrais ventilateurs : surveillez les températures.
 - Discord, Telegram et MQTT ont été testés avec des services simulés, pas avec les vrais.
-- Fenêtre ouverte, l'application utilise plus de mémoire (plus de 250 Mo) que réduite dans la zone de notification
-  (environ 130 Mo).
+- Fenêtre ouverte, l'application utilise plus de mémoire (250 à 330 Mo) que réduite près de l'horloge (35 à 60 Mo
+  depuis la 2.0.4). Ces chiffres ont été mesurés sur un seul PC.
+- Pendant la mise à jour d'un logiciel ou d'un pilote, l'affichage des Mo téléchargés a été testé avec des systèmes
+  simulés. Si Windows ne donne pas cette mesure, la barre s'anime sans pourcentage.
 
 ## Licences
 
